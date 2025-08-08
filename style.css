@@ -1,0 +1,43 @@
+.container{
+    padding-left: 50px;
+    padding-right: 50px;
+    margin: 30px;
+    margin-top: 60px;
+    
+    
+    
+}
+.box1{
+    display: inline-block;
+    width:300px;
+    margin-left: 10px;
+   
+    
+}
+.box2{
+    display: inline-block;
+    width:300px;
+    margin-left: 10px;
+    
+    
+}
+.box3{
+    display: inline-block;
+    width:300px;
+    margin-left: 10px;
+    
+ 
+}
+.box4{
+    display: inline-block;
+    width:300px;
+    margin-left: 10px;
+    
+   
+}
+img{
+    
+    width: 100%;
+    
+}
+
